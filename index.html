@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat café.com</title>
+</head>
+<body>
+    
+
+    <h1>𝓑𝓮𝓶 𝓥𝓲𝓷𝓭𝓸 𝓪𝓸 𝓒𝓪𝓽 𝓒𝓪𝓯𝓮́🐈‍⬛<h1>
+    <h6>-----------------------------</h6>
+    <h4>𝓕𝓲𝓺𝓾𝓮 𝓪 𝓿𝓸𝓷𝓽𝓪𝓭𝓮 𝓹𝓪𝓻𝓪 𝓯𝓪𝔃𝓮𝓻 𝓸 𝓼𝓮𝓾 𝓹𝓮𝓭𝓲𝓭𝓸!</h4>
+    
+    <h1>𝓝𝓸𝓶𝓮 𝓭𝓸 𝓹𝓮𝓭𝓲𝓭𝓸:</h1>
+      <label>Nome que deseja ser chamado: <input type="text" id="nome"></label>
+      <br>
+      <label>Quantos desse pedido deseja: <input type="text" id="quantidade" min="1"></label>
+      <br>
+
+    <h1>𝓢𝓮𝓵𝓮𝓬𝓲𝓸𝓷𝓮 𝓼𝓮𝓾 𝓹𝓮𝓭𝓲𝓭𝓸 𝓵𝓸𝓰𝓸 𝓪𝓫𝓪𝓲𝔁𝓸:</h1>
+
+   <h1>𝓒𝓪𝓯𝓮́𝓼☕:</h1>
+     <label> Escolha seu tipo de café:
+      <select id="Cafe"></select>
+     </label>
+    <br>
+
+   </select>
+
+   <br>
+
+    <h1>𝓒𝓱𝓪́𝓼🍵:</h1>
+    <label> Escolha seu tipo de chá:
+      <select id="Chas"></select>
+     </label>
+    <br>
+
+    <h1>𝓣𝓮𝓶𝓹𝓮𝓻𝓪𝓽𝓾𝓻𝓪 𝓭𝓪 𝓫𝓮𝓫𝓲𝓭𝓪:</h1>
+    <label> Escolha a temperatura da sua bebida:
+    <select id="temperatura"></select>
+   </label>
+  <br>
+
+
+   <h1>𝓔𝓶 𝓺𝓾𝓮 𝓭𝓮𝓼𝓮𝓳𝓪 𝓼𝓮𝓻 𝓼𝓮𝓻𝓿𝓲𝓭𝓸🥛:</h1>
+
+    <label> Escolha seu tamanho de copo:
+      <select id="Copos"></select>
+     </label>
+    <br> 
+
+    <label> Escolha seu tamanho de xícara
+      <select id="Xicaras"></select>
+     </label>
+    <br>
+
+   <h1>𝓞𝓹𝓲𝓬𝓲𝓸𝓷𝓪𝓲𝓼⭕:</h1>
+   
+    <label> Escolha se você gostaria de açúcar na sua bebida:
+      <select id="acucar"></select>
+     </label>
+    <br>
+
+   <label> Escolha se você gostaria de chocolate na sua bebida:
+    <select id="Chocolate"></select>
+   </label>
+  <br>
+
+   <label> Escolha se você gostaria de calda na sua bebida:
+    <select id="caldas"></select>
+   </label>
+  <br>
+
+   <label> Escolha se você gostaria de leite na sua bebida:
+    <select id="leites"></select>
+   </label>
+  <br>
+  
+  <h1>𝓒𝓸𝓶𝓲𝓭𝓪𝓼🍩:</h1>
+   <label> Escolha se você gostaria de alguma comida salgada: 
+    <select id="donuts_S"></select>
+   </label>
+  <br>
+   <label> Escolha se você gostaria de alguma comida doce:
+    <select id="donuts_D"></select>
+   </label>
+  <form>
+  <br>
+  <h1>𝓕𝓸𝓻𝓶𝓪 𝓭𝓮 𝓹𝓪𝓰𝓪𝓶𝓮𝓷𝓽𝓸💸:</h1>
+  <br>
+  <label>
+  <input type="radio" name="forma_pagamento" id="forma_pagamento" value="Pix" >Pix
+  </label>
+  <label>
+  <input type="radio" name="forma_pagamento" id="forma_pagamento" value="Cartão de crédito">Cartão de crédito 
+  </label>
+  <label>
+  <input type="radio" name="forma_pagamento" id="forma_pagamento" value="Cartão de débito">Cartão de débito
+  </label>
+  <label>
+  <input type="radio" name="forma_pagamento" id="forma_pagamento" value="Dinheiro físico">Dinheiro físico
+  </label>
+  <label>
+  <input type="radio" name="forma_pagamento" id="forma_pagamento" value="Vale refeição">Vale de refeição
+  </label>
+  <br><br>
+  
+  <button type="button" onclick="gerarRelatorio()">Terminar pedido</button>
+
+    </form>
+    
+  <div id="relatorio"></div>
+  <br>
+  <button onclick="window.print()">Gerar PDF do Relatório</button>
+   <script src="script.js"></script>
+   <link rel="stylesheet" href="style.css">
+</body>
+</html>
